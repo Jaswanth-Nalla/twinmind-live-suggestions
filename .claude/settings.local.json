@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(where node *)",
+      "Bash(where npm *)",
+      "Bash(where winget *)",
+      "Bash(where choco *)",
+      "PowerShell(winget install OpenJS.NodeJS.LTS --silent --accept-source-agreements --accept-package-agreements 2>&1)",
+      "PowerShell($env:PATH = $env:PATH + \";C:\\\\Program Files\\\\nodejs\"; Set-Location \"C:\\\\Users\\\\welcome\\\\Desktop\\\\Projects\\\\assignments\\\\twinmind\"; node --version; npm --version)",
+      "PowerShell(Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;$env:PATH\"; Set-Location \"C:\\\\Users\\\\welcome\\\\Desktop\\\\Projects\\\\assignments\\\\twinmind\"; npm install 2>&1 | Select-Object -Last 20)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;$env:PATH\"; Set-Location \"C:\\\\Users\\\\welcome\\\\Desktop\\\\Projects\\\\assignments\\\\twinmind\"; npm install next@latest 2>&1 | Select-Object -Last 10)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;$env:PATH\"; Set-Location \"C:\\\\Users\\\\welcome\\\\Desktop\\\\Projects\\\\assignments\\\\twinmind\"; npm run dev 2>&1 | Select-Object -First 30)",
+      "PowerShell(netstat -ano)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;$env:PATH\"; Set-Location \"C:\\\\Users\\\\welcome\\\\Desktop\\\\Projects\\\\assignments\\\\twinmind\"; Start-Process -FilePath \"C:\\\\Program Files\\\\nodejs\\\\node.exe\" -ArgumentList \"C:\\\\Program Files\\\\nodejs\\\\node_modules\\\\npm\\\\bin\\\\npm-cli.js\", \"run\", \"dev\" -NoNewWindow -PassThru)"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "defaultModel": "sonnet",
+  "extendedThinking": {
+    "maxTokens": 8000
+  },
+  "statusLine": {
+    "enabled": true,
+    "format": "{model} · {tokens_used}/{context_limit} · ${cost_usd}",
+    "refreshMs": 2000
+  }
+}
